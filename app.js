@@ -1,407 +1,497 @@
 const points = [
-    {
-        id: 1,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Ambiente de Escrita",
-        content: "Ambiente físico propício para a atividade literária<br><br>O ambiente de escrita não precisa ser bonito, silencioso ou perfeito. Ele precisa ser reconhecível. Um lugar que o seu cérebro associe automaticamente com “agora eu escrevo”.<br><br>Pode ser uma mesa simples, um canto do quarto, a mesa da cozinha à noite. O importante é que esse espaço reduza distrações e facilite o início. Quanto menos esforço você precisa para começar, maior a chance de continuar.<br><br>Ambiente não é luxo. É estratégia contra a procrastinação. Crie um esconderijo que tem essa aura, ela irá propiciar a atividade de escrita, a ideia é: Poucos itens para sua mente não ter tantos estímulos visuais.",
-        why: "Você consegue fazer 50 flexões no exército, talvez até diariamente, mas em casa — talvez — teria dificuldade em fazer 5 por dia; você tem mais facilidade em estudar dentro de uma biblioteca, do que no quintal de casa. O ambiente importa! A energia desses ambientes propiciam a atividade, de maneira que ela acontece naturalmente, sem muito esforço!",
-        completionPhrase: "Seu esconderijo está pronto – agora, as distrações somem!"
+    { 
+        id: 1, 
+        phase: 1, 
+        title: "Ambiente de Escrita", 
+        content: "Ambiente físico propício para a atividade literária\n\nO ambiente de escrita não precisa ser bonito, silencioso ou perfeito. Ele precisa ser reconhecível. Um lugar que o seu cérebro associe automaticamente com “agora eu escrevo”.\n\nPode ser uma mesa simples, um canto do quarto, a mesa da cozinha à noite. O importante é que esse espaço reduza distrações e facilite o início. Quanto menos esforço você precisa para começar, maior a chance de continuar.\n\nAmbiente não é luxo. É estratégia contra a procrastinação. Crie um esconderijo que tem essa aura, ela irá propiciar a atividade de escrita, a ideia é: Poucos itens para sua mente não ter tantos estímulos visuais.", 
+        why: "O ambiente importa! A energia desses ambientes propiciam a atividade, de maneira que ela acontece naturalmente, sem muito esforço!", 
+        completionPhrase: "Seu esconderijo está pronto – agora, as distrações somem!" 
     },
-    {
-        id: 2,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Alinhamento de Mentalidade",
-        content: "A — Você já tem tudo que precisa para começar<br>B — Compromisso com a existência, não com a perfeição<br><br>Você não está travado porque falta talento, estudo ou inspiração.<br><br>Você está travado porque acredita que ainda não está pronto. Esse checklist existe para quebrar essa mentira.<br><br>O compromisso aqui não é escrever bem. É escrever algo que exista.<br><br>Perfeição é um problema da revisão, não da criação. Histórias boas só nascem depois que histórias imperfeitas existem.<br><br>Enquanto você tentar acertar de primeira, você não começa.<br><br>Quando você aceita escrever mal no início, você avança.",
-        why: "",
-        completionPhrase: "Você já tem tudo – comece imperfeito e avance!"
+    { 
+        id: 2, 
+        phase: 1, 
+        title: "Alinhamento de Mentalidade", 
+        content: "A — Você já tem tudo que precisa para começar\nB — Compromisso com a existência, não com a perfeição\n\nVocê não está travado porque falta talento, estudo ou inspiração.\n\nVocê está travado porque acredita que ainda não está pronto. Esse checklist existe para quebrar essa mentira.\n\nO compromisso aqui não é escrever bem. É escrever algo que exista.\n\nPerfeição é um problema da revisão, não da criação. Histórias boas só nascem depois que histórias imperfeitas existem.\n\nEnquanto você tentar acertar de primeira, você não começa.\n\nQuando você aceita escrever mal no início, você avança.", 
+        completionPhrase: "Você já tem tudo – comece imperfeito e avance!" 
     },
-    {
-        id: 3,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Rotina de Escrita Bloqueada na Agenda",
-        content: "Se a escrita não tem horário, ela vira desejo abstrato.<br><br>Bloquear um horário na agenda é um ato de respeito com a sua história.<br><br>Não precisa ser longo: 20 ou 30 minutos já funcionam. O importante é que esse horário exista e seja tratado como compromisso real, não como “se sobrar tempo”.<br><br>Escritores não escrevem quando dá vontade. Escrevem quando chega a hora.",
-        why: "",
-        completionPhrase: "Horário marcado é promessa cumprida – escreva quando chega a hora."
+    { 
+        id: 3, 
+        phase: 1, 
+        title: "Rotina de Escrita Bloqueada na Agenda", 
+        content: "Se a escrita não tem horário, ela vira desejo abstrato.\n\nBloquear um horário na agenda é um ato de respeito com a sua história.\n\nNão precisa ser longo: 20 ou 30 minutos já funcionam. O importante é que esse horário exista e seja tratado como compromisso real, não como “se sobrar tempo”.\n\nEscritores não escrevem quando dá vontade. Escrevem quando chega a hora.", 
+        completionPhrase: "Horário marcado é promessa cumprida – escreva quando chega a hora." 
     },
-    {
-        id: 4,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Metas de Escrita",
-        content: "Metas não existem para te pressionar, e sim para te orientar.<br><br>Sem meta, você nunca sabe se avançou ou não.<br><br>Defina algo simples e mensurável:<br>– número de palavras<br>– número de páginas<br>– ou tempo escrevendo<br><br>Meta pequena, cumprida com constância, vence qualquer explosão ocasional de motivação.",
-        why: "",
-        completionPhrase: "Pequenas metas constroem grandes histórias – você avançou hoje!"
+    { 
+        id: 4, 
+        phase: 1, 
+        title: "Metas de Escrita", 
+        content: "Metas não existem para te pressionar, e sim para te orientar.\n\nSem meta, você nunca sabe se avançou ou não.\n\nDefina algo simples e mensurável:\n– número de palavras\n– número de páginas\n– ou tempo escrevendo\n\nMeta pequena, cumprida com constância, vence qualquer explosão ocasional de motivação.", 
+        completionPhrase: "Pequenas metas constroem grandes histórias – você avançou hoje!" 
     },
-    {
-        id: 5,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Organização de Arquivos",
-        content: "Arquivo perdido gera frustração. Frustração gera abandono.<br><br>Crie uma pasta clara para o seu livro. Dentro dela, separe rascunhos, anotações e versões. Isso reduz o caos mental e evita aquela sensação de “não sei onde parei”.<br><br>Organização aqui não é estética. É proteção contra desistência.",
-        why: "",
-        completionPhrase: "Caos evitado – sua história está segura e acessível."
+    { 
+        id: 5, 
+        phase: 1, 
+        title: "Organização de Arquivos", 
+        content: "Arquivo perdido gera frustração. Frustração gera abandono.\n\nCrie uma pasta clara para o seu livro. Dentro dela, separe rascunhos, anotações e versões. Isso reduz o caos mental e evita aquela sensação de “não sei onde parei”.\n\nOrganização aqui não é estética. É proteção contra desistência.", 
+        completionPhrase: "Caos evitado – sua história está segura e acessível." 
     },
-    {
-        id: 6,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Lista de Inspirações",
-        content: "De que obras a sua obra bebe?<br><br>Nenhuma história nasce do nada.<br><br>Listar suas inspirações te ajuda a entender o tipo de experiência que você quer criar no leitor.<br><br>Não é para copiar. É para se orientar.<br><br>Quando você sabe o que te emociona como leitor, fica mais fácil escrever algo que emocione como autor.<br><br>Essa lista funciona como um norte emocional.",
-        why: "",
-        completionPhrase: "Suas inspirações guiam – emocione como você foi emocionado."
+    { 
+        id: 6, 
+        phase: 1, 
+        title: "Lista de Inspirações", 
+        content: "De que obras a sua obra bebe?\n\nNenhuma história nasce do nada.\n\nListar suas inspirações te ajuda a entender o tipo de experiência que você quer criar no leitor.\n\nNão é para copiar. É para se orientar.\n\nQuando você sabe o que te emociona como leitor, fica mais fácil escrever algo que emocione como autor.\n\nEssa lista funciona como um norte emocional.", 
+        completionPhrase: "Suas inspirações guiam – emocione como você foi emocionado." 
     },
-    {
-        id: 7,
-        phase: 1,
-        phaseName: "Preparação Básica",
-        title: "Ambientação do Mundo Imaginada",
-        content: "Você não precisa criar um mundo inteiro agora.<br><br>Precisa apenas imaginar o suficiente para escrever a primeira cena.<br><br>Onde a história acontece?<br>Qual o clima?<br>Que tipo de mundo é esse?<br><br>Clareza mínima gera segurança máxima para começar.",
-        why: "",
-        completionPhrase: "Mundo esboçado – agora, entre nele com segurança."
+    { 
+        id: 7, 
+        phase: 1, 
+        title: "Ambientação do Mundo Imaginada", 
+        content: "Você não precisa criar um mundo inteiro agora.\n\nPrecisa apenas imaginar o suficiente para escrever a primeira cena.\n\nOnde a história acontece?\n\nQual o clima?\n\nQue tipo de mundo é esse?\n\nClareza mínima gera segurança máxima para começar.", 
+        completionPhrase: "Mundo esboçado – agora, entre nele com segurança." 
     },
-    {
-        id: 8,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Escolha de Imagens e Músicas Inspiracionais",
-        content: "Imagens e músicas funcionam como atalhos emocionais.<br><br>Elas te colocam rapidamente no clima da história sem exigir esforço racional.<br><br>Não é distração. É preparação emocional.<br><br>Use referências visuais e sonoras que te façam sentir o livro antes de escrevê-lo.<br><br>Sentimento vem antes da técnica.",
-        why: "",
-        completionPhrase: "Atalhos emocionais ativados – sinta a história antes de escrevê-la."
+    { 
+        id: 8, 
+        phase: 2, 
+        title: "Escolha de Imagens e Músicas Inspiracionais", 
+        content: "Imagens e músicas funcionam como atalhos emocionais.\n\nElas te colocam rapidamente no clima da história sem exigir esforço racional.\n\nNão é distração. É preparação emocional.\n\nUse referências visuais e sonoras que te façam sentir o livro antes de escrevê-lo.\n\nSentimento vem antes da técnica.", 
+        completionPhrase: "Atalhos emocionais ativados – sinta a história antes de escrevê-lo." 
     },
-    {
-        id: 9,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Escolha das Cenas Importantes",
-        content: "Faróis que fazem você querer continuar<br><br>Essas cenas são os momentos que fazem você pensar:<br>“Eu preciso escrever isso.”<br><br>Elas não precisam estar detalhadas agora. Basta saber que existem.<br><br>Elas funcionam como faróis no meio da neblina — você não vê o caminho inteiro, mas sabe para onde está indo.<br><br>Ter cenas desejadas evita abandonar a história no meio.",
-        why: "",
-        completionPhrase: "Faróis acesos – você sabe para onde ir na neblina."
+    { 
+        id: 9, 
+        phase: 2, 
+        title: "Escolha das Cenas Importantes", 
+        content: "Faróis que fazem você querer continuar\n\nEssas cenas são os momentos que fazem você pensar:\n\n“Eu preciso escrever isso.”\n\nElas não precisam estar detalhadas agora. Basta saber que existem.", 
+        completionPhrase: "Faróis acesos – você sabe para onde ir na neblina." 
     },
-    {
-        id: 10,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Personagens Principais Criados",
-        content: "Você não precisa saber tudo sobre eles.<br><br>Precisa apenas saber quem são, o que querem e o que os machuca.<br><br>Personagens claros facilitam decisões narrativas.<br><br>Quando você sabe quem está na cena, escrever deixa de ser um esforço abstrato.<br><br>Histórias avançam quando personagens têm desejo.",
-        why: "",
-        completionPhrase: "Personagens com desejos – agora, a história se move sozinha."
+    { 
+        id: 10, 
+        phase: 2, 
+        title: "Personagens Principais Criados", 
+        content: "Você não precisa saber tudo sobre eles.\n\nPrecisa apenas saber quem são, o que querem e o que os machuca.\n\nPersonagens claros facilitam decisões narrativas.\n\nQuando você sabe quem está na cena, escrever deixa de ser um esforço abstrato.\n\nHistórias avançam quando personagens têm desejo.", 
+        completionPhrase: "Personagens com desejos – agora, a história se move sozinha." 
     },
-    {
-        id: 11,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Utilização de IA",
-        content: "A IA não substitui sua história. Ela apoia o processo.<br><br>Use para destravar ideias, organizar pensamentos, testar possibilidades ou reduzir insegurança técnica. Não use para terceirizar sua voz.<br><br>A IA é uma ferramenta. O coração da história continua sendo seu.",
-        why: "",
-        completionPhrase: "Ferramenta ao seu lado – sua voz continua no comando."
+    { 
+        id: 11, 
+        phase: 2, 
+        title: "Utilização de IA", 
+        content: "A IA não substitui sua história. Ela apoia o processo.\n\nUse para destravar ideias, organizar pensamentos, testar possibilidades ou reduzir insegurança técnica. Não use para terceirizar sua voz.\n\nA IA é uma ferramenta. O coração da história continua sendo seu.", 
+        completionPhrase: "Ferramenta ao seu lado – sua voz continua no comando." 
     },
-    {
-        id: 12,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Sinopse",
-        content: "A sinopse é a história contada sem enfeite.<br><br>Ela te ajuda a enxergar se a ideia se sustenta.<br><br>Não é para vender o livro ainda.<br><br>É para você entender o que está escrevendo e não se perder no caminho.<br><br>Quem não sabe explicar a própria história, se perde ao escrevê-la.",
-        why: "",
-        completionPhrase: "História explicada – você não se perderá no caminho."
+    { 
+        id: 12, 
+        phase: 2, 
+        title: "Sinopse", 
+        content: "A sinopse é a história contada sem enfeite.\n\nEla te ajuda a enxergar se a ideia se sustenta.\n\nNão é para vender o livro ainda.\n\nÉ para você entender o que está escrevendo e não se perder no caminho.\n\nQuem não sabe explicar a própria história, se perde ao escrevê-la.", 
+        completionPhrase: "História explicada – você não se perderá no caminho." 
     },
-    {
-        id: 13,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Conhecimento Básico da Proposta do Livro",
-        content: "Estudo breve sobre o tema<br><br>Você não precisa ser especialista.<br><br>Precisa apenas não se sentir completamente perdido.<br><br>Esse estudo é limitado e funcional.<br><br>Ele serve para dar segurança suficiente para escrever, não para adiar o começo.<br><br>Pesquisa que impede escrita é fuga disfarçada.",
-        why: "",
-        completionPhrase: "Base de conhecimento formada – escreva com autoridade."
+    { 
+        id: 13, 
+        phase: 2, 
+        title: "Conhecimento Básico da Proposta do Livro", 
+        content: "Estudo breve sobre o tema\n\nVocê não precisa ser especialista.\n\nPrecisa apenas não se sentir completamente perdido.\n\nEsse estudo é limitado e funcional.\n\nEle serve para dar segurança suficiente para escrever, não para adiar o começo.\n\nPesquisa que impede escrita é fuga disfarçada.", 
+        completionPhrase: "Segurança ganha – pesquise o suficiente, escreva o resto." 
     },
-    {
-        id: 14,
-        phase: 2,
-        phaseName: "Criação Essencial",
-        title: "Escolha do Conflito Central / Vilão",
-        content: "Toda história anda por causa de um problema.<br><br>Definir o conflito central evita que o livro vire uma sequência solta de cenas.<br><br>O vilão nem sempre é uma pessoa. Pode ser uma situação, uma ideia, um sistema ou um medo interno.<br><br>Sem conflito, não há avanço narrativo.",
-        why: "",
-        completionPhrase: "Conflito definido – sua história ganha movimento real."
+    { 
+        id: 14, 
+        phase: 2, 
+        title: "Escolha do Conflito Central / Vilão", 
+        content: "Toda história anda por causa de um problema.\n\nDefinir o conflito central evita que o livro vire uma sequência solta de cenas.\n\nO vilão nem sempre é uma pessoa. Pode ser uma situação, uma ideia, um sistema ou um medo interno.\n\nSem conflito, não há avanço narrativo.", 
+        completionPhrase: "Conflito definido – sua história ganha movimento real." 
     },
-    {
-        id: 15,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Desenvolvimento de Personagens",
-        content: "Aqui você começa a aprofundar motivações, contradições e falhas.<br><br>Personagens interessantes não são perfeitos — são humanos.<br><br>Esse desenvolvimento não precisa estar completo agora.<br><br>Ele evolui junto com a escrita.<br><br>Personagem cresce enquanto a história avança.",
-        why: "",
-        completionPhrase: "Personagens humanos – eles crescem com você."
+    { 
+        id: 15, 
+        phase: 3, 
+        title: "Desenvolvimento de Personagens", 
+        content: "Aqui você começa a aprofundar motivações, contradições e falhas.\n\nPersonagens interessantes não são perfeitos — são humanos.\n\nEsse desenvolvimento não precisa estar completo agora.\n\nEle evolui junto com a escrita.\n\nPersonagem cresce enquanto a história avança.", 
+        completionPhrase: "Personagens humanos – eles crescem com você." 
     },
-    {
-        id: 16,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Escolha do Tipo de Narrador",
-        content: "Primeira pessoa, terceira pessoa, narrador observador…<br><br>Essa escolha muda completamente a experiência do leitor.<br><br>Escolha o tipo que te faz escrever com menos resistência.<br><br>O melhor narrador é aquele que você consegue sustentar.<br><br>Facilidade aqui é estratégia, não preguiça.",
-        why: "",
-        completionPhrase: "Narrador escolhido – escreva com fluidez natural."
+    { 
+        id: 16, 
+        phase: 3, 
+        title: "Escolha do Tipo de Narrador", 
+        content: "Primeira pessoa, terceira pessoa, narrador observador…\n\nEssa escolha muda completamente a experiência do leitor.\n\nEscolha o tipo que te faz escrever com menos resistência.\n\nO melhor narrador é aquele que você consegue sustentar.\n\nFacilidade aqui é estratégia, não preguiça.", 
+        completionPhrase: "Narrador escolhido – escreva com fluidez natural." 
     },
-    {
-        id: 17,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Estrutura de Enredo",
-        content: "Escolha de qual será utilizada<br><br>Estrutura não engessa criatividade. Ela organiza.<br><br>Escolher uma estrutura te dá um mapa básico: começo, meio e fim.<br><br>Você não precisa segui-la à risca, mas precisa de um esqueleto.<br><br>Criatividade sem estrutura vira abandono.",
-        why: "",
-        completionPhrase: "Esqueleto pronto – criatividade agora tem base."
+    { 
+        id: 17, 
+        phase: 3, 
+        title: "Estrutura de Enredo", 
+        content: "Escolha de qual será utilizada\n\nEstrutura não engessa criatividade. Ela organiza.\n\nEscolher uma estrutura te dá um mapa básico: começo, meio e fim.\n\nVocê não precisa segui-la à risca, mas precisa de um esqueleto.\n\nCriatividade sem estrutura vira abandono.", 
+        completionPhrase: "Esqueleto pronto – criatividade agora tem base." 
     },
-    {
-        id: 18,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Clímax",
-        content: "O que é e como usar<br><br>O clímax é o ponto de maior tensão da história.<br><br>É quando vários problemas explodem ao mesmo tempo e algo precisa mudar.<br><br>Aqui, você não resolve tudo com calma.<br><br>Você pressiona o personagem até o limite.<br><br>Histórias são lembradas pelo clímax.",
-        why: "",
-        completionPhrase: "Tensão máxima – sua história será inesquecível."
+    { 
+        id: 18, 
+        phase: 3, 
+        title: "Clímax", 
+        content: "O que é e como usar\n\nO clímax é o ponto de maior tensão da história.\n\nÉ quando vários problemas explodem ao mesmo tempo e algo precisa mudar.\n\nAqui, você não resolve tudo com calma.\n\nVocê pressiona o personagem até o limite.\n\nHistórias são lembradas pelo clímax.", 
+        completionPhrase: "Tensão máxima – sua história será inesquecível." 
     },
-    {
-        id: 19,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Sinopse Expandida",
-        content: "Agora você amplia a sinopse inicial.<br><br>Mais detalhes, mais causa e consequência, mais clareza do arco.<br><br>Essa versão serve como guia durante a escrita.<br><br>Quando você se perder, ela te puxa de volta.<br><br>Não é prisão. É orientação.",
-        why: "",
-        completionPhrase: "Guia ampliado – volte aqui quando precisar."
+    { 
+        id: 19, 
+        phase: 3, 
+        title: "Sinopse Expandida", 
+        content: "Agora você amplia a sinopse inicial.\n\nMais detalhes, mais causa e consequência, mais clareza do arco.\n\nEssa versão serve como guia durante a escrita.\n\nQuando você se perder, ela te puxa de volta.\n\nNão é prisão. É orientação.", 
+        completionPhrase: "Guia ampliado – volte aqui quando precisar." 
     },
-    {
-        id: 20,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Escolha do Formato de Início da História",
-        content: "Onde o leitor entra na sua história?<br>No meio da ação, antes do conflito, após um evento marcante?<br><br>Essa decisão influencia diretamente o engajamento inicial.<br><br>Escolha um começo que te dê vontade de continuar escrevendo.<br><br>Se você não quer seguir, o leitor também não vai.",
-        why: "",
-        completionPhrase: "Início engajante – você e o leitor querem continuar."
+    { 
+        id: 20, 
+        phase: 3, 
+        title: "Escolha do Formato de Início da História", 
+        content: "Onde o leitor entra na sua história?\n\nNo meio da ação, antes do conflito, após um evento marcante?\n\nEssa decisão influencia diretamente o engajamento inicial.\n\nEscolha um começo que te dê vontade de continuar escrevendo.\n\nSe você não quer seguir, o leitor também não vai.", 
+        completionPhrase: "Início engajante – você e o leitor querem continuar." 
     },
-    {
-        id: 21,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Revisões",
-        content: "Revisar não é corrigir tudo de uma vez.<br><br>É um processo em camadas.<br><br>Primeiro estrutura, depois cenas, depois linguagem.<br><br>Nunca misture revisão com escrita inicial.<br><br>Revisão é para depois que o texto existe.",
-        why: "",
-        completionPhrase: "Camadas polidas – o texto existe, agora refine."
+    { 
+        id: 21, 
+        phase: 3, 
+        title: "Escreva!", 
+        content: "Se você completou todas as tarefas passadas, esse é o momento de começar! Sim, é fácil assim, pois você tem a sinopse expandida para te guiar!\n\nAs cenas importantes que já marcam e norteiam sua mente, que estão lá para serem revisitadas; já estudou o que era pertinente, está com a psiquê dos personagens em mãos, sabe bem quais serão os conflitos, tem ciência da utilidade da IA, está com suas pastas organizadas, sabe qual a forma de introduzir o leitor na história, enfim. \nVocê está pronto(a)!\n\nA ideia é sempre estar revendo todos os pontos do checklist para manter-se produtivo(a), mas o mais difícil já foi feito, agora basta entrar na identidade de escritor, fechando os olhos e visitar aquela playlist, revisitar as imagens e começar a escrever baseando-se na sua estrutura de enredo e sinopse expandida!", 
+        completionPhrase: "Escreva! A sua história merece existir." 
     },
-    {
-        id: 22,
-        phase: 3,
-        phaseName: "Finalização e Lançamento",
-        title: "Publicação",
-        content: "Publicar não é o fim. É a consequência de não desistir.<br><br>Aqui você decide formato, caminho e expectativas realistas.<br><br>Não precisa ser perfeito, famoso ou grandioso.<br><br>Publicar é declarar: essa história existe.",
-        why: "",
-        completionPhrase: "História declarada – você não desistiu, e isso é vitória!"
+    { 
+        id: 22, 
+        phase: 3, 
+        title: "Revisões", 
+        content: "Revisar não é corrigir tudo de uma vez. É um processo em camadas.\n\nPrimeiro estrutura, depois cenas, depois linguagem.\n\nNunca misture revisão com escrita inicial.\n\nRevisão é para depois que o texto existe.", 
+        completionPhrase: "Camadas polidas – o texto existe, agora refine." 
+    },
+    { 
+        id: 23, 
+        phase: 3, 
+        title: "Publicação", 
+        content: "Publicar não é o fim. É a consequência de não desistir.\n\nAqui você decide formato, caminho e expectativas realistas.\n\nNão precisa ser perfeito, famoso ou grandioso.\n\nPublicar é declarar: essa história existe.", 
+        completionPhrase: "História declarada – você não desistiu, e isso é vitória!" 
     }
 ];
 
-const motivationalPhrases = [
+const quotes = [
     "Escreva mal, mas escreva – a perfeição vem depois.",
     "O mais assustador é a página em branco. – Stephen King",
-    "A primeira versão de qualquer coisa é um rascunho. – Ernest Hemingway",
-    "Você não pode editar uma página em branco. – Jodi Picoult",
-    "Escrever é a pintura da voz. – Voltaire",
-    "A inspiração existe, mas ela tem que te encontrar trabalhando. – Pablo Picasso",
-    "Não espere. O tempo nunca será o ideal. – Napoleon Hill",
-    "Cada palavra escrita é uma vitória sobre o silêncio.",
-    "Sua história merece ser contada.",
-    "O segredo de avançar é começar. – Mark Twain",
-    "Escrever é um ato de coragem.",
-    "Um passo de cada vez, uma palavra de cada vez.",
-    "Confie no processo, a clareza virá.",
-    "O rascunho é apenas você contando a história para si mesmo. – Terry Pratchett",
-    "Não tenha medo de falhar, tenha medo de não tentar.",
-    "A disciplina é a ponte entre metas e realizações.",
-    "Sua voz é única. Use-a.",
-    "O sucesso é a soma de pequenos esforços repetidos dia após dia.",
-    "Foco no progresso, não na perfeição.",
-    "Hoje é um ótimo dia para escrever uma página."
+    "Comece onde você está, use o que você tem, faça o que você pode. – Arthur Ashe",
+    "Sua história merece existir.",
+    "Imperfeição é o início da grandeza.",
+    "Escreva agora, refine depois."
 ];
 
-// State Management
+const phases = [
+    { id: 1, title: "Preparação Básica", icon: "icone-fase1.png" },
+    { id: 2, title: "Criação Essencial", icon: "icone-fase2.png" },
+    { id: 3, title: "Estruturação e Finalização", icon: "icone-fase3.png" }
+];
+
+const STORAGE_KEY = 'escritor_48h_state_v9';
+const FEEDBACK_LINK = "https://forms.gle/exemplo";
+const TUTORIAL_VIDEO_LINK = "https://youtube.com/exemplo_tutorial";
+
 let state = {
-    checks: JSON.parse(localStorage.getItem('checks')) || Array(22).fill(false),
-    notes: JSON.parse(localStorage.getItem('notes')) || Array(22).fill(""),
-    currentPointId: null
+    checks: new Array(23).fill(false),
+    notes: new Array(23).fill(""),
+    openPhases: [false, false, false],
+    screenHistory: ['screen-dashboard']
 };
 
-function saveState() {
-    localStorage.setItem('checks', JSON.stringify(state.checks));
-    localStorage.setItem('notes', JSON.stringify(state.notes));
-    updateProgress();
+// ====================== RESTO DO CÓDIGO (não alterado) ======================
+function loadState() {
+    try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+            const parsed = JSON.parse(saved);
+            state = { ...state, ...parsed };
+        }
+    } catch (e) { console.error(e); }
 }
 
-// Navigation
-function showScreen(screenId) {
+function saveState() {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        updateProgress();
+    } catch (e) { console.error(e); }
+}
+
+function showScreen(screenId, pushHistory = true) {
     document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
     document.getElementById(screenId).classList.add('active');
     window.scrollTo(0, 0);
     
-    if (screenId === 'screen-dashboard') {
-        renderDashboard();
-    } else if (screenId === 'screen-list') {
-        renderList();
+    const floatBtn = document.getElementById('btn-float-home');
+    floatBtn.style.display = (screenId === 'screen-dashboard') ? 'none' : 'flex';
+
+    if (screenId === 'screen-list') renderList();
+    
+    if (pushHistory && state.screenHistory[state.screenHistory.length - 1] !== screenId) {
+        state.screenHistory.push(screenId);
     }
 }
 
-// Progress Calculation
+function handleBack() {
+    if (state.screenHistory.length > 1) {
+        state.screenHistory.pop();
+        const prevScreen = state.screenHistory[state.screenHistory.length - 1];
+        showScreen(prevScreen, false);
+    } else {
+        if (window.AndroidBridge) {
+            window.AndroidBridge.goToHome();
+        } else {
+            showScreen('screen-dashboard', false);
+        }
+        state.screenHistory = ['screen-dashboard'];
+    }
+}
+
 function updateProgress() {
-    const completedCount = state.checks.filter(c => c).length;
-    const percentage = Math.round((completedCount / 22) * 100);
+    const completed = state.checks.filter(c => c).length;
+    const total = points.length;
+    const percent = Math.round((completed / total) * 100);
     
-    const fillElements = [
-        document.getElementById('dashboard-progress-fill'),
-        document.getElementById('list-progress-fill')
-    ];
+    const progTextEl = document.getElementById('progress-text');
+    const listProgTextEl = document.getElementById('list-progress-text');
+    if (progTextEl) progTextEl.innerText = `${completed}/${total} pontos desbloqueados (${percent}%)`;
+    if (listProgTextEl) listProgTextEl.innerText = `${completed}/${total} pontos (${percent}%)`;
     
-    fillElements.forEach(el => {
-        if (el) el.style.width = `${percentage}%`;
-    });
-    
-    const textEl = document.getElementById('dashboard-progress-text');
-    if (textEl) {
-        textEl.innerText = `${completedCount}/22 pontos desbloqueados (${percentage}%)`;
+    const fillLeft = document.getElementById('book-fill-left');
+    const fillRight = document.getElementById('book-fill-right');
+    if (fillLeft && fillRight) {
+        const halfTotal = total / 2;
+        fillLeft.setAttribute('width', Math.min(33, (completed / halfTotal) * 33));
+        fillRight.setAttribute('width', completed > halfTotal ? ((completed - halfTotal) / halfTotal) * 33 : 0);
     }
 }
 
-// Dashboard Rendering
-function renderDashboard() {
-    const phraseEl = document.getElementById('daily-phrase');
-    const randomPhrase = motivationalPhrases[Math.floor(Math.random() * motivationalPhrases.length)];
-    phraseEl.innerText = `"${randomPhrase}"`;
-    updateProgress();
+function togglePhase(phaseId) {
+    const index = phaseId - 1;
+    state.openPhases[index] = !state.openPhases[index];
+    saveState();
+    renderList();
 }
 
-// List Rendering
 function renderList() {
-    const container = document.getElementById('checklist-items');
+    const container = document.getElementById('checklist-container');
+    if (!container) return;
     container.innerHTML = '';
     
-    let currentPhase = 0;
-    
-    points.forEach((point, index) => {
-        if (point.phase !== currentPhase) {
-            currentPhase = point.phase;
-            const header = document.createElement('div');
-            header.className = 'phase-header';
-            header.innerHTML = `<img src="icone-fase${currentPhase}.png" alt="Ícone Fase ${currentPhase}" width="50" height="50"> Fase ${currentPhase}: ${point.phaseName}`;
-            container.appendChild(header);
-        }
+    phases.forEach(phase => {
+        const isOpen = state.openPhases[phase.id - 1];
+        const phaseWrapper = document.createElement('div');
+        phaseWrapper.className = 'phase-wrapper';
         
-        const card = document.createElement('div');
-        card.className = 'point-card';
-        card.onclick = () => showDetails(point.id);
-        
-        const isChecked = state.checks[index];
-        
-        card.innerHTML = `
-            <img src="icone-ponto.png" alt="Ícone Ponto" width="50" height="50">
-            <div class="point-title">${point.title}</div>
-            <div class="custom-checkbox ${isChecked ? 'checked' : ''}"></div>
+        phaseWrapper.innerHTML = `
+            <div class="phase-header ${!isOpen ? 'collapsed' : ''}" onclick="togglePhase(${phase.id})">
+                <div class="phase-header-content">
+                    <img src="${phase.icon}" alt="Fase" width="30" style="margin-right:10px;"> 
+                    Fase ${phase.id}: ${phase.title}
+                </div>
+                <svg class="phase-toggle-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 9l6 6 6-6"/>
+                </svg>
+            </div>
+            <div class="phase-content ${!isOpen ? 'collapsed' : ''}">
+                ${points.filter(p => p.phase === phase.id).map(point => `
+                    <div class="point-card" onclick="showDetails(${point.id})">
+                        <img src="icone-ponto.png" alt="Ponto" width="30" style="margin-right:10px;">
+                        <div class="point-title">${point.title}</div>
+                        <div class="custom-checkbox ${state.checks[point.id - 1] ? 'checked' : ''}">
+                            <svg viewBox="0 0 24 24"><path d="M20 6L9 17L4 12" /></svg>
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
         `;
-        
-        container.appendChild(card);
+        container.appendChild(phaseWrapper);
     });
-    updateProgress();
 }
 
-// Details Rendering
 function showDetails(id) {
-    state.currentPointId = id;
     const point = points.find(p => p.id === id);
-    const index = id - 1;
-    const isChecked = state.checks[index];
-    const note = state.notes[index];
-    
     const container = document.getElementById('details-view');
     container.innerHTML = `
         <div class="details-header">
-            <img src="icone-ponto.png" alt="Ícone Ponto" width="50" height="50">
+            <img src="icone-ponto.png" alt="Ícone" width="80" height="80">
             <h2>${point.title}</h2>
         </div>
-        <div class="details-content">
-            <p>${point.content}</p>
-            ${point.why ? `<strong>Por quê?</strong><p>${point.why}</p>` : ''}
-            
-            <label class="large-checkbox-container">
-                <input type="checkbox" class="large-checkbox" ${isChecked ? 'checked' : ''} onchange="toggleCheck(${id}, this.checked)">
-                <span>Marcar como concluído</span>
-            </label>
-            
-            <textarea class="notes-area" placeholder="Minhas ideias para este ponto..." oninput="saveNote(${id}, this.value)">${note}</textarea>
+        <div class="card details-content">
+            <p>${point.content.replace(/\n/g, '<br>')}</p>
+            ${point.why ? `<br><strong>Por quê?</strong><p>${point.why}</p>` : ''}
         </div>
+        <div class="large-check-container" onclick="toggleCheck(${id})">
+            <div class="custom-checkbox ${state.checks[id - 1] ? 'checked' : ''}" id="detail-checkbox">
+                <svg viewBox="0 0 24 24"><path d="M20 6L9 17L4 12" /></svg>
+            </div>
+            <span style="font-weight:bold;">Marcar como concluído</span>
+        </div>
+        <textarea class="notes-area" placeholder="Minhas ideias para este ponto..." oninput="saveNote(${id}, this.value)">${state.notes[id - 1]}</textarea>
     `;
-    
     showScreen('screen-details');
 }
 
-// Actions
-function toggleCheck(id, isChecked) {
-    const index = id - 1;
-    state.checks[index] = isChecked;
+function toggleCheck(id) {
+    state.checks[id - 1] = !state.checks[id - 1];
+    if (state.checks[id - 1]) showModal(points[id - 1].completionPhrase);
     saveState();
-    
-    if (isChecked) {
-        const point = points.find(p => p.id === id);
-        showModal(point.completionPhrase);
-    }
+    showDetails(id);
 }
 
 function saveNote(id, value) {
-    const index = id - 1;
-    state.notes[index] = value;
+    state.notes[id - 1] = value;
     saveState();
 }
 
 function showModal(phrase) {
-
-    const modal = document.getElementById('modal');
-    const phraseEl = document.getElementById('modal-phrase');
-    phraseEl.innerText = phrase;
-    modal.classList.add('active');
-    
-    setTimeout(() => {
-        modal.classList.remove('active');
-    }, 3000);
+    document.getElementById('modal-phrase').innerText = phrase;
+    document.getElementById('modal-overlay').style.display = 'flex';
 }
 
-function resetProgress() {
-    if (confirm("Tem certeza que deseja resetar todo o seu progresso? Isso apagará todos os checks e anotações.")) {
-        state.checks = Array(22).fill(false);
-        state.notes = Array(22).fill("");
-        saveState();
-        renderDashboard();
-        alert("Progresso resetado com sucesso!");
+function closeModal() {
+    document.getElementById('modal-overlay').style.display = 'none';
+}
+
+function showAlert(title, body, confirmCb = null, timer = 0) {
+    document.getElementById('alert-title').innerText = title;
+    document.getElementById('alert-body').innerText = body;
+    const overlay = document.getElementById('custom-alert');
+    const timerEl = document.getElementById('alert-timer');
+    const confirmBtn = document.getElementById('alert-btn-confirm');
+    
+    overlay.style.display = 'flex';
+    
+    if (timer > 0) {
+        timerEl.style.display = 'block';
+        confirmBtn.disabled = true;
+        let timeLeft = timer;
+        timerEl.innerText = timeLeft;
+        
+        const interval = setInterval(() => {
+            timeLeft--;
+            timerEl.innerText = timeLeft;
+            if (timeLeft <= 0) {
+                clearInterval(interval);
+                confirmBtn.disabled = false;
+                timerEl.style.display = 'none';
+            }
+        }, 1000);
+    } else {
+        timerEl.style.display = 'none';
+        confirmBtn.disabled = false;
     }
+
+    window.confirmAlert = () => {
+        overlay.style.display = 'none';
+        if (confirmCb) confirmCb();
+    };
+}
+
+function closeAlert() {
+    document.getElementById('custom-alert').style.display = 'none';
+}
+
+function watchTutorial() {
+    window.location.href = TUTORIAL_VIDEO_LINK;
 }
 
 function exportNotes() {
-    let text = "CHECKLIST ESCRITOR DESTRAVADO EM 48H - RELATÓRIO DE PROGRESSO\n";
-    text += "============================================================\n\n";
-    
-    points.forEach((point, index) => {
-        const status = state.checks[index] ? "[CONCLUÍDO]" : "[PENDENTE]";
-        text += `${point.id}. ${point.title} ${status}\n`;
-        text += `Anotações: ${state.notes[index] || "Nenhuma anotação."}\n`;
-        text += "------------------------------------------------------------\n";
+    let text = "MEU PROGRESSO - ESCRITOR DESTRAVADO\n\n";
+    points.forEach((p, i) => {
+        text += `${state.checks[i] ? "[X]" : "[ ]"} ${p.title}\nConteúdo: ${p.content}\nAnotações: ${state.notes[i] || "Nenhuma"}\n\n`;
     });
     
-    const blob = new Blob([text], { type: 'text/plain' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'meu-progresso-escritor.txt';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    URL.revokeObjectURL(url);
+    if (window.AndroidBridge) {
+        window.AndroidBridge.downloadText("meu-progresso.txt", text);
+    } else {
+        const blob = new Blob([text], { type: 'text/plain' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'meu-progresso.txt';
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => {
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }, 100);
+    }
 }
 
-// Initialize
+async function exportPDF() {
+    try {
+        const { jsPDF } = window.jspdf;
+        const doc = new jsPDF();
+        doc.setFontSize(18);
+        doc.text("Meu Progresso - Escritor Destravado", 10, 20);
+        doc.setFontSize(10);
+        let y = 30;
+        
+        points.forEach((p, i) => {
+            if (y > 260) { doc.addPage(); y = 20; }
+            doc.setFont("helvetica", "bold");
+            doc.text(`${state.checks[i] ? "[X]" : "[ ]"} ${p.title}`, 10, y);
+            y += 6;
+            
+            doc.setFont("helvetica", "normal");
+            const contentLines = doc.splitTextToSize(p.content, 180);
+            doc.text(contentLines, 10, y);
+            y += (contentLines.length * 5) + 2;
+            
+            doc.setFont("helvetica", "italic");
+            const note = state.notes[i] || "Sem anotações";
+            const splitNote = doc.splitTextToSize(`Minhas Anotações: ${note}`, 170);
+            doc.text(splitNote, 15, y);
+            y += (splitNote.length * 5) + 8;
+        });
+        
+        const base64 = doc.output('datauristring').split(',')[1];
+
+        if (window.AndroidBridge) {
+            window.AndroidBridge.downloadPDF("meu-progresso.pdf", base64);
+        } else {
+            const pdfBlob = doc.output('blob');
+            const url = URL.createObjectURL(pdfBlob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'meu-progresso.pdf';
+            document.body.appendChild(a);
+            a.click();
+            setTimeout(() => {
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }, 100);
+        }
+    } catch (e) {
+        console.error(e);
+        alert("Erro ao gerar PDF: " + e.message);
+    }
+}
+
+function openFeedback() {
+    window.location.href = FEEDBACK_LINK;
+}
+
+function reportProblem() {
+    window.location.href = "mailto:senorlabios@senorlabios.com?subject=Problema no App Checklist Escritor";
+}
+
+function startResetTimer() {
+    showAlert("Resetar Progresso", "Você tem certeza que deseja apagar TODO o seu progresso? Esta ação não pode ser desfeita.", () => {
+        localStorage.removeItem(STORAGE_KEY);
+        location.reload();
+    }, 15);
+}
+
 window.onload = () => {
-    renderDashboard();
+    loadState();
+    updateProgress();
+    const quoteEl = document.getElementById('daily-quote');
+    if (quoteEl) quoteEl.innerText = `"${quotes[Math.floor(Math.random() * quotes.length)]}"`;
 };
+
+window.showScreen = showScreen;
+window.handleBack = handleBack;
+window.togglePhase = togglePhase;
+window.showDetails = showDetails;
+window.toggleCheck = toggleCheck;
+window.saveNote = saveNote;
+window.closeModal = closeModal;
+window.watchTutorial = watchTutorial;
+window.exportNotes = exportNotes;
+window.exportPDF = exportPDF;
+window.openFeedback = openFeedback;
+window.reportProblem = reportProblem;
+window.startResetTimer = startResetTimer;
+window.closeAlert = closeAlert;
