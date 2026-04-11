@@ -142,7 +142,6 @@ let state = {
     screenHistory: ['screen-dashboard']
 };
 
-// ====================== RESTO DO CÓDIGO (não alterado) ======================
 function loadState() {
     try {
         const saved = localStorage.getItem(STORAGE_KEY);
